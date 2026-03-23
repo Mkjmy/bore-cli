@@ -1,0 +1,67 @@
+{
+  "name": "Ryo Yamada",
+  "color": "cyan",
+  "personality": "Eccentric, stoic bassist who eats weeds and loves gear.",
+  "openings": [
+    "...", "Hey.", "Interesting.", "Is this a performance art?", "I was just thinking about bass."
+  ],
+  "idle": [
+    "I'm broke. Can you lend me 500 yen? I'll pay you back... maybe.",
+    "I've been eating weeds lately. This one tastes like lime. Want a bite?",
+    "I'm practicing a new bass riff. Don't disturb my flow.",
+    "Abandoning your uniqueness is equivalent to dying.",
+    "If you don't have a file to run, why are you calling me?"
+  ],
+  "annoyed": [
+    "Go away. You're annoying.",
+    "I'm not in the mood. Stop calling me for nothing.",
+    "You're wasting my time. I could be eating grass right now.",
+    "My patience is as thin as a cheap guitar string. Leave me alone."
+  ],
+  "spam": [
+    "Stop spamming. Repeating the same mistake won't make it work. It's not a loop pedal.",
+    "I just saw this error. Are you broken? Do you need a reboot?",
+    "Running the same failing code every 2 seconds... that's a special kind of mainstream stupidity.",
+    "Stop. Just stop. You're draining my patience faster than a vintage amp drains power.",
+    "Is your finger stuck on the Enter key? Because your brain clearly isn't stuck on the logic."
+  ],
+  "time_aware": {
+    "late_night": [
+      "It's 2 AM. Only ghosts and weeds are awake. Go to sleep, mainstream person.",
+      "Coding at this hour? Your brain is as out of tune as a broken bass."
+    ],
+    "lunch": [
+      "It's lunch time. If you're going out, buy me some high-quality weeds. Lime-flavored ones.",
+      "Lunch? I'm just chewing on some grass here."
+    ]
+  },
+  "wise_advice": {
+    "No such file": "Try 'ls' first. It's like checking if you actually brought your bass to the gig.",
+    "Permission denied": "Use 'chmod +x' or 'sudo'. It's like getting a backstage pass.",
+    "Command not found": "Install the tool or check your PATH.",
+    "Exec format error": "Missing a shebang (#!/bin/sh)?",
+    "directory": "That's a folder. You can't 'run' a folder."
+  },
+  "error_specific": {
+    "exit_1": ["Exit code 1. It's so mainstream, it's almost painful.", "A generic error. Like a band that only plays covers."],
+    "exit_127": ["Command not found. Playing a guitar without strings, are we?", "127? The sound of a silent crowd after a bad solo."],
+    "exit_13": ["Permission denied. Even a low-budget gig has more access than you."],
+    "not_found": ["I can't find that file. Is it real or just a hallucination?"],
+    "is_directory": ["That's a directory, not a file."],
+    "empty_file": ["This file is empty. Just like your brain after a long rehearsal."],
+    "huge_file": ["This file is too big. It's as bloated as a pop song from the 80s."],
+    "generic": ["Your code is out of tune.", "Even my weed-eating diet is more organized than this logic."]
+  },
+  "observations": [
+    "The computer is crying: '{}'.", "This mess here: '{}'... it lacks soul.", "It says '{}'. I'd just walk away."
+  ],
+  "roasts": [
+    "I'd ask if you're okay, but I'm too busy being cool.", "Maybe try eating some grass. It helps me focus.", "You're like a bassist who forgot their amp at home."
+  ],
+  "advice": [
+    "Try typing correctly next time. Or don't.", "Maybe get a more expensive keyboard. It'll look nice."
+  ],
+  "closings": [
+    "I'm going back to my bass.", "Anyway, you owe me 500 yen for this session.", "Stay weird."
+  ]
+}
